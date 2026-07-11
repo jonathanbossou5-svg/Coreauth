@@ -1,0 +1,8 @@
+# Ignorer les fichiers de log locaux
+debug_log.txt
+
+# Ignorer les configurations d'éditeurs ou de l'OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
